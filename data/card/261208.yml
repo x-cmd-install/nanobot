@@ -1,0 +1,188 @@
+about:
+  description: "Your lightweight open-source personal agent."
+  license: MIT
+  homepage: https://nanobot.wiki
+  head: aff69ab
+  archived: false
+  latestVersion: "v0.5.0"
+  latestRelease: "v0.5.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-08T10:16:06Z
+timeline:
+  created: 2026-02-01
+  lastCommit: 2026-12-08
+  lastVersion: 2026-12-07
+  lastRelease: 2026-12-07
+  lastPrerelease: 
+popularity:
+  star: 50623
+  watcher: 213
+  fork: 8814
+  release: 24
+  contributor: 473
+  pullRequest: 4924
+  issue: 1671
+language:
+  Python: 14876948
+  TypeScript: 9916478
+  CSS: 166721
+  JavaScript: 109537
+  TLA: 60302
+  Shell: 36892
+  PowerShell: 33665
+  HTML: 11423
+  Dockerfile: 2595
+totalBytes: 25214561
+recent:
+  last30d:
+    since: 2026-11-08
+    release: 2
+    mergedPR: 346
+    openPR: 13
+    closedIssue: 43
+    openIssue: 34
+    commit: 367
+  last60d:
+    since: 2026-10-09
+    release: 4
+    mergedPR: 659
+    openPR: 90
+    closedIssue: 80
+    openIssue: 50
+    commit: 775
+  last90d:
+    since: 2026-09-09
+    release: 5
+    mergedPR: 870
+    openPR: 155
+    closedIssue: 119
+    openIssue: 69
+    commit: 1235
+  last180d:
+    since: 2026-06-11
+    release: 7
+    mergedPR: 1539
+    openPR: 269
+    closedIssue: 319
+    openIssue: 115
+    commit: 2622
+  last360d:
+    since: 2025-12-13
+    release: 24
+    mergedPR: 2531
+    openPR: 616
+    closedIssue: 1424
+    openIssue: 247
+    commit: 4978
+  last720d:
+    since: 2024-12-18
+    release: 24
+    mergedPR: 2531
+    openPR: 616
+    closedIssue: 1424
+    openIssue: 247
+    commit: 5664
+total:
+  release: 24
+  mergedPR: 2531
+  openPR: 618
+  closedIssue: 1424
+  openIssue: 247
+  commit: 5664
+---
+path: /home/runner/.x-repo/github.com/HKUDS/nanobot
+collectedAt: 2026-12-08T10:16:22Z
+loc:
+  Python:
+    code: 304148
+    comments: 8374
+    blanks: 42700
+    files: 1151
+  Tsx:
+    code: 123097
+    comments: 1244
+    blanks: 7810
+    files: 484
+  TypeScript:
+    code: 75881
+    comments: 1648
+    blanks: 5814
+    files: 507
+  Json:
+    code: 70522
+    comments: 0
+    blanks: 4
+    files: 274
+  Css:
+    code: 4406
+    comments: 149
+    blanks: 447
+    files: 52
+  JavaScript:
+    code: 2472
+    comments: 52
+    blanks: 201
+    files: 18
+  Sh:
+    code: 851
+    comments: 19
+    blanks: 94
+    files: 5
+  PowerShell:
+    code: 707
+    comments: 4
+    blanks: 31
+    files: 1
+  Svg:
+    code: 595
+    comments: 1
+    blanks: 0
+    files: 195
+  Toml:
+    code: 193
+    comments: 12
+    blanks: 17
+    files: 2
+  ForgeConfig:
+    code: 174
+    comments: 0
+    blanks: 0
+    files: 17
+  Html:
+    code: 87
+    comments: 2
+    blanks: 0
+    files: 6
+  Yaml:
+    code: 75
+    comments: 16
+    blanks: 4
+    files: 3
+  Dockerfile:
+    code: 49
+    comments: 7
+    blanks: 15
+    files: 1
+  Sql:
+    code: 24
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 10086
+    blanks: 4777
+    files: 119
+  Text:
+    code: 0
+    comments: 975
+    blanks: 233
+    files: 8
+total:
+  code: 587273
+  comments: 22686
+  blanks: 62305
+  files: 2844
+---
+
+---
