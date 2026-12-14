@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 28101964,
       "digest": "sha256:0a562f94b328680b1489f1806e53795bd4082a788645efcc440d05640f43bc12",
-      "download_count": 41,
+      "download_count": 46,
       "created_at": "2026-12-07T15:10:32Z",
       "updated_at": "2026-12-07T15:21:58Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.0/nanobot-tui-darwin-arm64.zip"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 95,
       "digest": "sha256:682042ae3405efad34ccf321c1375192ba954027db4e644b854e138e8ec75a9c",
-      "download_count": 32,
+      "download_count": 36,
       "created_at": "2026-12-07T15:10:32Z",
       "updated_at": "2026-12-07T15:10:32Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.0/nanobot-tui-darwin-arm64.zip.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 30644153,
       "digest": "sha256:7c535923afc5a7096fb3ea6c22ba269a72be58b6dd5bd52a0eebca417271f60f",
-      "download_count": 38,
+      "download_count": 39,
       "created_at": "2026-12-07T15:10:32Z",
       "updated_at": "2026-12-07T15:23:30Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.0/nanobot-tui-darwin-x64.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 93,
       "digest": "sha256:b2468c3b18b72ce4f6432da6cd2e793037e13b88df39e0362c592411e338249b",
-      "download_count": 27,
+      "download_count": 30,
       "created_at": "2026-12-07T15:10:32Z",
       "updated_at": "2026-12-07T15:10:32Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.0/nanobot-tui-darwin-x64.zip.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 47951164,
       "digest": "sha256:21339359c2ac588398fdde80ed0bb048feda18ab6f8c4ccdc3abd03970b92ff0",
-      "download_count": 36,
+      "download_count": 38,
       "created_at": "2026-12-07T15:10:35Z",
       "updated_at": "2026-12-07T15:15:43Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.0/nanobot-tui-linux-x64.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 92,
       "digest": "sha256:bcb7b891faf0a9cb6eed0ff8218114d0e1f07064db053ef505deb1793d18274d",
-      "download_count": 18,
+      "download_count": 20,
       "created_at": "2026-12-07T15:10:39Z",
       "updated_at": "2026-12-07T15:10:40Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.0/nanobot-tui-linux-x64.zip.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 47036793,
       "digest": "sha256:0f096967892ed7fa2e93284d2f646e9674dd31a3760cd6e4b16c148d28e69c29",
-      "download_count": 96,
+      "download_count": 115,
       "created_at": "2026-12-07T15:10:43Z",
       "updated_at": "2026-12-07T15:15:45Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.0/nanobot-tui-win32-x64.exe.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 41338532,
       "digest": "sha256:2f9d4036478cb53e6037525254a5fe008d5a5617ee0fda4c5c18333bb822091b",
-      "download_count": 74,
+      "download_count": 79,
       "created_at": "2026-12-07T15:15:48Z",
       "updated_at": "2026-12-07T15:20:12Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.0/nanobot_ai-0.5.0-py3-none-macosx_13_0_arm64.whl"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 43941220,
       "digest": "sha256:b58459f62c4026bac3e140bf21b4de017319349251c2b2f065003c795aa94c03",
-      "download_count": 70,
+      "download_count": 75,
       "created_at": "2026-12-07T15:15:50Z",
       "updated_at": "2026-12-07T15:20:29Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.0/nanobot_ai-0.5.0-py3-none-macosx_13_0_x86_64.whl"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 60855500,
       "digest": "sha256:30d14cab53b91eec8430b1a7f0012ac94ea220e59fa78e7d5253fa725f640c3a",
-      "download_count": 29,
+      "download_count": 30,
       "created_at": "2026-12-07T15:20:15Z",
       "updated_at": "2026-12-07T15:27:17Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.0/nanobot_ai-0.5.0-py3-none-manylinux_2_17_aarch64.whl"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 60424001,
       "digest": "sha256:d43cd060f338d9fc317300dba91ffdcda1ee8a4f9de11241a23e852911a06a66",
-      "download_count": 79,
+      "download_count": 84,
       "created_at": "2026-12-07T15:22:02Z",
       "updated_at": "2026-12-07T15:28:02Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.0/nanobot_ai-0.5.0-py3-none-win_amd64.whl"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 3036,
       "digest": "sha256:d686e307f493bbd4e21b239649a6513446bc017b7d3f855c04a8f7ef63d85c73",
-      "download_count": 52,
+      "download_count": 57,
       "created_at": "2026-12-07T15:25:28Z",
       "updated_at": "2026-12-07T15:25:29Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.0/release-manifest.json"
