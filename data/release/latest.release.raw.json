@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 28230824,
       "digest": "sha256:57da88d5c11fc3ce588eab110d3305ea70e20948dde5bc5870f2f75a573882ca",
-      "download_count": 20,
+      "download_count": 23,
       "created_at": "2026-12-14T19:22:57Z",
       "updated_at": "2026-12-14T19:23:12Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.1/nanobot-tui-darwin-arm64.zip"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 95,
       "digest": "sha256:d72d81fd89049833dd22549d69c167e87f5a250a19347ce17230a8698055e67a",
-      "download_count": 16,
+      "download_count": 18,
       "created_at": "2026-12-14T19:22:55Z",
       "updated_at": "2026-12-14T19:22:56Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.1/nanobot-tui-darwin-arm64.zip.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 30770879,
       "digest": "sha256:c05d538326e26baaa26e3d3fea176a11f38cbbf130a2217670f2838c585e9f5e",
-      "download_count": 31,
+      "download_count": 34,
       "created_at": "2026-12-14T19:22:57Z",
       "updated_at": "2026-12-14T19:23:12Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.1/nanobot-tui-darwin-x64.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 93,
       "digest": "sha256:fcd779169024a271650d93709febcf233fc8031a08cfa5fd3a2d948391f6588e",
-      "download_count": 15,
+      "download_count": 17,
       "created_at": "2026-12-14T19:22:55Z",
       "updated_at": "2026-12-14T19:22:56Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.1/nanobot-tui-darwin-x64.zip.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 47669542,
       "digest": "sha256:3ffb44225b4f15dcd99417705f0132c45b668222198b82fd1f2894bc521522ef",
-      "download_count": 14,
+      "download_count": 16,
       "created_at": "2026-12-14T19:34:07Z",
       "updated_at": "2026-12-14T19:35:00Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.1/nanobot-tui-linux-arm64.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 94,
       "digest": "sha256:90977c8c780a5b6febfddc28c6bbc9f024b3bd13619be8a23e034476d3d3ace2",
-      "download_count": 13,
+      "download_count": 15,
       "created_at": "2026-12-14T19:22:56Z",
       "updated_at": "2026-12-14T19:22:56Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.1/nanobot-tui-linux-arm64.zip.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 48081949,
       "digest": "sha256:8b8f3bcd5b3d7217e889c1cc502e3f0f4044e6cb42759397b9214e8666ea58c4",
-      "download_count": 16,
+      "download_count": 19,
       "created_at": "2026-12-14T19:34:07Z",
       "updated_at": "2026-12-14T19:34:59Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.1/nanobot-tui-linux-x64.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 92,
       "digest": "sha256:80a59bbcfd1665677e4f7fa1516d17f528d480e057970766e4aa9404858803c9",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-14T19:22:55Z",
       "updated_at": "2026-12-14T19:22:56Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.1/nanobot-tui-linux-x64.zip.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 47156911,
       "digest": "sha256:d80dd014caf4ffd24a874fd45bf9fe14f8446635c0fbdca0754b48474440bf6a",
-      "download_count": 32,
+      "download_count": 42,
       "created_at": "2026-12-14T19:34:07Z",
       "updated_at": "2026-12-14T19:34:58Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.1/nanobot-tui-win32-x64.exe.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:0bf30d8ca60fc2ed527b26a59cdf1604364c921431bc3bc6cc78191beb94bb24",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-12-14T19:22:55Z",
       "updated_at": "2026-12-14T19:22:56Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.1/nanobot-tui-win32-x64.exe.zip.sha256"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 42588952,
       "digest": "sha256:b76cfd88f9a3119a12cd25d8f45bf09092afe3a7d42ecf452a70dc278e82eee0",
-      "download_count": 19,
+      "download_count": 23,
       "created_at": "2026-12-14T19:22:57Z",
       "updated_at": "2026-12-14T19:23:16Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.1/nanobot_ai-0.5.1-py3-none-macosx_13_0_arm64.whl"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 45195035,
       "digest": "sha256:c0ed8d93ee3e8165e1f955e1847ba97308f0f46752002b0bd972d40fe252eac6",
-      "download_count": 18,
+      "download_count": 21,
       "created_at": "2026-12-14T19:22:58Z",
       "updated_at": "2026-12-14T19:23:18Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.1/nanobot_ai-0.5.1-py3-none-macosx_13_0_x86_64.whl"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 62106193,
       "digest": "sha256:33e90a464e4e8dcabb2b8033477fdaca4cac58bff5e3c9c08d37f6ed218a15e9",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-14T19:34:07Z",
       "updated_at": "2026-12-14T19:35:13Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.1/nanobot_ai-0.5.1-py3-none-manylinux_2_17_aarch64.whl"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 62575600,
       "digest": "sha256:05ddf3bce83b302414a0792efb8416b26fd9534ee97a34c22dc312cc3ebd4e3b",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-12-14T19:34:07Z",
       "updated_at": "2026-12-14T19:35:12Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.1/nanobot_ai-0.5.1-py3-none-manylinux_2_17_x86_64.whl"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 61677148,
       "digest": "sha256:6f972f7e70bf521c155eec1869c4e034acded2f77beaf15274b2030300ba3824",
-      "download_count": 19,
+      "download_count": 22,
       "created_at": "2026-12-14T19:34:59Z",
       "updated_at": "2026-12-14T19:35:18Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.1/nanobot_ai-0.5.1-py3-none-win_amd64.whl"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 14033597,
       "digest": "sha256:a4086734009d7fdfb3ba83a6264eb1c20f845cc33d300ffabf657914947336ca",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-12-14T19:22:56Z",
       "updated_at": "2026-12-14T19:23:04Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.1/nanobot_ai-0.5.1.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 3036,
       "digest": "sha256:23a0db33a284fd5e1f3c38077520695dfef10be4ce8b0e52a26473764a133e59",
-      "download_count": 23,
+      "download_count": 25,
       "created_at": "2026-12-14T19:22:56Z",
       "updated_at": "2026-12-14T19:22:57Z",
       "browser_download_url": "https://github.com/HKUDS/nanobot/releases/download/v0.5.1/release-manifest.json"
@@ -654,8 +654,8 @@
   "body": "This patch reduces repeated work in long conversations and improves recovery when a connection drops.\r\n\r\n- **Sessions and tools.** nanobot reuses stable prompt content between tool calls and writes less data at recovery checkpoints. The token counter now includes the `cl100k_base` vocabulary for offline use.\r\n- **WebUI.** Reconnecting to a chat restores in-progress replies. Streaming code shows line numbers as it arrives, and the mobile layout handles narrow screens and rotation more consistently.\r\n- **Terminal and integrations.** The TUI avoids unnecessary redraws while idle and checks the selected provider settings when testing a connection. MCP no longer reconnects just because a tool returned invalid output.\r\n\r\n### Before upgrading\r\n\r\nIf your conversations are already in SQLite and you do not rely on legacy per-feature proxy URLs, upgrade with your existing installation method. For a manual upgrade, stop nanobot and back up each instance's configuration, data and workspaces first. Restart and check the running version, an existing chat and your connection settings.\r\n\r\nThis release supports manual upgrades. If the app cannot verify an update, use the original installation method. For standard PyPI installs, use `uv tool upgrade nanobot-ai` or `pipx upgrade nanobot-ai` with the manager that installed it. If your installation pins a wheel URL or uses custom options, review them with that manager first. The installer may decline to replace a pinned source or an unfamiliar pipx configuration.\r\n\r\n**Still using JSONL history or per-feature proxy URLs? Use 0.5.0 first.** Back up every instance, then start 0.5.0 for each workspace with its usual account and config. Open an old conversation, verify the shared proxy and each feature's opt-in, save the configuration and update any launcher environment. Restart 0.5.0 and check again before upgrading.\r\n\r\n0.5.1 leaves old JSONL files untouched but no longer reads them. Old per-feature proxy URLs are ignored without warning; check `network.proxy` and each feature's `useProxy` before connecting. If you missed the migration, use 0.5.0 on a **copy of the pre-upgrade backup**, never on the newer database.\r\n\r\n[Upgrade guide](https://github.com/HKUDS/nanobot/blob/v0.5.1/docs/updating.md) · [Full changelog](https://github.com/HKUDS/nanobot/compare/v0.5.0...v0.5.1)\r\n",
   "reactions": {
     "url": "https://api.github.com/repos/HKUDS/nanobot/releases/482175365/reactions",
-    "total_count": 15,
-    "+1": 3,
+    "total_count": 16,
+    "+1": 4,
     "-1": 0,
     "laugh": 2,
     "hooray": 4,
