@@ -14,15 +14,15 @@ x install nanobot
 
 ## Code insight
 
-Total: **619,318** lines of code across **2546** files in the top 5 languages.
+Total: **619,087** lines of code across **2544** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 303,619 | 8,382 | 42,472 | 1145 |
-| Tsx | 137,309 | 1,454 | 8,662 | 510 |
-| TypeScript | 91,253 | 2,043 | 6,947 | 550 |
-| Json | 75,924 | 0 | 4 | 286 |
-| Css | 5,255 | 199 | 567 | 55 |
+| Python | 303,711 | 8,384 | 42,483 | 1145 |
+| Tsx | 136,904 | 1,440 | 8,611 | 508 |
+| TypeScript | 91,263 | 2,044 | 6,948 | 550 |
+| Json | 75,960 | 0 | 4 | 286 |
+| Css | 5,311 | 202 | 572 | 55 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **619,318** lines of code across **2546** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.5.1` (2026-12-14)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-17
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 50,787 · **Forks**: 8,827 · **Open issues**: 1,758 · **Contributors**: 489
+- **Stars**: 50,812 · **Forks**: 8,831 · **Open issues**: 1,767 · **Contributors**: 490
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 2723 · **Open PRs**: 419 · **Closed issues**: 1528 · **Open issues**: 230 · **Commits**: 5886
+- **Releases**: 25 · **Merged PRs**: 2728 · **Open PRs**: 432 · **Closed issues**: 1529 · **Open issues**: 238 · **Commits**: 5891
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 3 | 477 | 20 | 98 | 55 | 507 |
-| last60d | 2026-10-17 | 5 | 748 | 59 | 138 | 69 | 866 |
-| 90d | 2026-09-17 | 5 | 1012 | 132 | 176 | 86 | 1362 |
-| last180d | 2026-06-19 | 8 | 1678 | 216 | 375 | 127 | 2705 |
-| 360d | 2025-12-21 | 25 | 2723 | 417 | 1528 | 230 | 5200 |
-| last720d | 2024-12-26 | 25 | 2723 | 417 | 1528 | 230 | 5886 |
+| 30d | 2026-11-17 | 3 | 479 | 31 | 99 | 54 | 512 |
+| last60d | 2026-10-18 | 5 | 747 | 72 | 137 | 77 | 871 |
+| 90d | 2026-09-18 | 5 | 1011 | 144 | 175 | 94 | 1367 |
+| last180d | 2026-06-20 | 8 | 1680 | 229 | 373 | 134 | 2710 |
+| 360d | 2025-12-22 | 25 | 2728 | 430 | 1529 | 238 | 5205 |
+| last720d | 2024-12-27 | 25 | 2728 | 430 | 1529 | 238 | 5891 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for nanobot lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T11:23:11Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T05:04:04Z._
